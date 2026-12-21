@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Student Management System
 
 ## Overview
@@ -8,3 +9,8 @@ Student registration
 Student search
 Student information management
 
+=======
+## Features
+Student online registration
+Student profile management
+>>>>>>> feature-ID1744973
