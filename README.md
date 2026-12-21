@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Student Management System
 
 ## Overview
@@ -14,3 +15,5 @@ Student information management
 Student online registration
 Student profile management
 >>>>>>> feature-ID1744973
+=======
+>>>>>>> parent of 093c963 (feat: add student search)
